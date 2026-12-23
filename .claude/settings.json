@@ -1,0 +1,14 @@
+{
+  "enabledPlugins": {
+    "c-level-skills@claude-code-skills": true,
+    "executive-mentor@claude-code-skills": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-code-skills": {
+      "source": {
+        "source": "github",
+        "repo": "alirezarezvani/claude-skills"
+      }
+    }
+  }
+}
